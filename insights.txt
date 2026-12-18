@@ -1,0 +1,7 @@
+Dataset: demo
+Selected model: Logistic Regression
+Test ROC-AUC: 0.707; recall: 0.341; precision: 0.519.
+Highest training contract churn: Month-to-month (34.4%, n=681).
+Top permutation feature: tenure.
+Recommendations: investigate onboarding and support issues; pilot voluntary retention offers and evaluate them with a randomized test.
+Limitations: observational snapshot, associations not causal, engagement proxies, scores not calibrated. Validate on future data and compare subgroup errors before deployment. Demo metrics do not establish IBM or real-world performance.
